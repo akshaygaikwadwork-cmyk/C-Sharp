@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fibonacci_pattern", "fibonacci_pattern\fibonacci_pattern.csproj", "{B281C8BD-357A-4812-83E3-BF955CC165ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B281C8BD-357A-4812-83E3-BF955CC165ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B281C8BD-357A-4812-83E3-BF955CC165ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B281C8BD-357A-4812-83E3-BF955CC165ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B281C8BD-357A-4812-83E3-BF955CC165ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA3F42E5-3E6F-4958-8FA3-9241705D5EE3}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AccessSpecifierExample/AccessSpecifierExample.csproj" />
+  <Project Path="AccessSpecifierExampleCrossCheckAssembly/AccessSpecifierExampleCrossCheckAssembly.csproj" />
+</Solution>

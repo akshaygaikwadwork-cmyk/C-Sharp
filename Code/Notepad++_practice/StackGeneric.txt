@@ -1,0 +1,24 @@
+Generic Collection -
+
+1) Stack 
+=>
+
+public class StackEx2 
+{
+	public void method1()
+	{
+		Stack<string> stackList = new Stack<string>();
+		{
+			stackList.Push("FirstInsert");
+			stackList.Push("SecondInsert");
+			stackList.Push("ThirdInsert");
+			stackList.Push("FourthInsert");
+			stackList.Push("FifthInsert");
+		}
+		
+		foreach(var item in stackList)
+		{
+			Console.WriteLine(item);
+		}
+	}
+}	

@@ -1,0 +1,24 @@
+Generic Collection -
+
+1) Queue 
+=>
+
+public class QueueEx2 
+{
+	public void method1()
+	{
+		Queue<string> QueueList = new Queue<string>();
+		{
+			QueueList.Enqueue("FirstInsert");
+			QueueList.Enqueue("SecondInsert");
+			QueueList.Enqueue("ThirdInsert");
+			QueueList.Enqueue("FourthInsert");
+			QueueList.Enqueue("FifthInsert");
+		}
+		
+		foreach(var item in QueueList)
+		{
+			Console.WriteLine(item);
+		}
+	}
+}	
